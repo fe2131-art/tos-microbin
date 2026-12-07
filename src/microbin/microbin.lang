@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the MicroBin TOS 7 Docker application.
+# File name MUST be: microbin.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin 是为 TerraMaster NAS 打造的自托管剪贴板与文件分享工具。可分享文本片段、文件和短链接，支持过期时间与阅后即焚，界面小巧快速。基于 MicroBin 官方 Docker 镜像（BSD-3-Clause 许可证）打包。默认无需登录：能访问本应用的人均可上传和查看内容，请仅在可信网络中使用，或按帮助页面的说明设置管理员密码。"
+
+[zh-hk]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin 是為 TerraMaster NAS 打造的自託管剪貼簿與檔案分享工具。可分享文字片段、檔案和短連結，支援過期時間與閱後即焚，介面小巧快速。基於 MicroBin 官方 Docker 映像（BSD-3-Clause 授權）打包。預設無需登入：能存取本應用的人均可上傳和查看內容，請僅在可信網路中使用，或按幫助頁面的說明設定管理員密碼。"
+
+[en-us]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[ko-kr]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin은 TerraMaster NAS를 위한 자체 호스팅 페이스트빈 및 파일 공유 웹 앱입니다. 만료 시간과 읽은 후 삭제 옵션을 지원하는 텍스트 조각, 파일, 단축 링크를 작고 빠른 인터페이스로 공유할 수 있습니다. 공식 MicroBin Docker 이미지(BSD-3-Clause 라이선스)를 기반으로 패키징되었습니다. 기본적으로 로그인이 필요 없습니다. 앱에 접근할 수 있는 사람은 누구나 업로드하고 볼 수 있으므로, 신뢰할 수 있는 네트워크에서만 사용하거나 도움말 페이지의 안내에 따라 관리자 비밀번호를 설정하세요."
+
+[ja-jp]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin は TerraMaster NAS 向けのセルフホスト型ペーストビン・ファイル共有 Web アプリです。テキスト断片・ファイル・短縮リンクを、有効期限や読取後削除のオプション付きで共有でき、小さく高速なインターフェースです。公式 MicroBin Docker イメージ（BSD-3-Clause ライセンス）を基にパッケージ化しました。既定ではログイン不要です。アプリに到達できる人は誰でも投稿・閲覧できるため、信頼できるネットワークでのみ使うか、ヘルプページの説明に従って管理者パスワードを設定してください。"
+
+[de-de]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin ist eine selbst gehostete Pastebin- und Filesharing-Web-App für Ihr TerraMaster NAS. Teilen Sie Textschnipsel, Dateien und Kurzlinks mit Ablaufdatum und Burn-after-Reading-Optionen über eine winzige, schnelle Oberfläche. Paketiert aus dem offiziellen MicroBin-Docker-Image (BSD-3-Clause-Lizenz). Standardmäßig ist keine Anmeldung erforderlich: Wer die App erreichen kann, kann Pastes hochladen und ansehen. Nutzen Sie sie daher nur in Ihrem vertrauenswürdigen Netzwerk oder legen Sie ein Admin-Passwort an, wie auf der Hilfeseite der App beschrieben."
+
+[fr-fr]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin est une application web auto-hébergée de pastebin et de partage de fichiers pour votre NAS TerraMaster. Partagez des extraits de texte, des fichiers et des liens courts avec des options d'expiration et de suppression après lecture, grâce à une interface minuscule et rapide. Package créé à partir de l'image Docker officielle MicroBin (licence BSD-3-Clause). Par défaut, aucune connexion n'est requise : toute personne pouvant atteindre l'application peut envoyer et consulter des pastes. Gardez-la donc sur votre réseau de confiance ou définissez un mot de passe administrateur comme indiqué sur la page d'aide de l'application."
+
+[it-it]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin è un'app web self-hosted di pastebin e condivisione file per il tuo NAS TerraMaster. Condividi frammenti di testo, file e link brevi con opzioni di scadenza e di eliminazione dopo la lettura, tramite un'interfaccia minuscola e veloce. Pacchetto basato sull'immagine Docker ufficiale di MicroBin (licenza BSD-3-Clause). Per impostazione predefinita non è richiesto alcun login: chiunque possa raggiungere l'app può caricare e visualizzare i paste, quindi usala solo sulla tua rete fidata oppure imposta una password amministratore come descritto nella pagina di aiuto dell'app."
+
+[es-es]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin es una app web autohospedada de pastebin y uso compartido de archivos para tu NAS TerraMaster. Comparte fragmentos de texto, archivos y enlaces cortos con opciones de caducidad y de borrado tras la lectura, con una interfaz diminuta y rápida. Empaquetado desde la imagen Docker oficial de MicroBin (licencia BSD-3-Clause). Por defecto no se requiere inicio de sesión: cualquiera que pueda acceder a la app puede subir y ver pastes, así que mantenla en tu red de confianza o establece una contraseña de administrador como se describe en la página de ayuda de la aplicación."
+
+[hu-hu]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "A MicroBin egy önkiszolgáló pastebin és fájlmegosztó webalkalmazás TerraMaster NAS eszközökhöz. Osszon meg szövegrészleteket, fájlokat és rövid hivatkozásokat lejárati és olvasás utáni törlési lehetőséggel, apró, gyors felületen. A hivatalos MicroBin Docker-kép (BSD-3-Clause licenc) alapján csomagolva. Alapértelmezés szerint nincs szükség bejelentkezésre: aki eléri az alkalmazást, feltölthet és megtekinthet tartalmakat, ezért csak megbízható hálózaton használja, vagy állítson be rendszergazdai jelszót az alkalmazás súgójában leírtak szerint."
+
+[pl-pl]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin to samodzielnie hostowana aplikacja internetowa pastebin i udostępniania plików dla Twojego NAS TerraMaster. Udostępniaj fragmenty tekstu, pliki i krótkie linki z opcjami wygaśnięcia i usuwania po odczytaniu, w niewielkim, szybkim interfejsie. Spakowano na podstawie oficjalnego obrazu Docker MicroBin (licencja BSD-3-Clause). Domyślnie logowanie nie jest wymagane: każdy, kto może dotrzeć do aplikacji, może przesyłać i przeglądać wpisy, więc trzymaj ją w zaufanej sieci lub ustaw hasło administratora zgodnie z opisem na stronie pomocy aplikacji."
+
+[tr-tr]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin, TerraMaster NAS'ınız için kendi kendine barındırılan bir pastebin ve dosya paylaşım web uygulamasıdır. Metin parçalarını, dosyaları ve kısa bağlantıları süre sonu ve okuduktan sonra silme seçenekleriyle, küçük ve hızlı bir arayüzle paylaşın. Resmi MicroBin Docker görüntüsünden (BSD-3-Clause lisansı) paketlenmiştir. Varsayılan olarak giriş gerekmez: uygulamaya ulaşabilen herkes paste yükleyip görüntüleyebilir, bu nedenle onu yalnızca güvenilir ağınızda tutun veya uygulamanın yardım sayfasında anlatıldığı gibi bir yönetici parolası belirleyin."
+
+[ru-ru]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin — это автономное веб-приложение pastebin и обмена файлами для вашего NAS TerraMaster. Делитесь фрагментами текста, файлами и короткими ссылками с опциями срока действия и удаления после прочтения через крошечный быстрый интерфейс. Пакет собран из официального Docker-образа MicroBin (лицензия BSD-3-Clause). По умолчанию вход не требуется: любой, кто может добраться до приложения, может загружать и просматривать записи, поэтому держите его только в доверенной сети или задайте пароль администратора, как описано на странице справки приложения."
+
+[pt-pt]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "O MicroBin é uma aplicação web autoalojada de pastebin e partilha de ficheiros para o seu NAS TerraMaster. Partilhe fragmentos de texto, ficheiros e ligações curtas com opções de expiração e de eliminação após leitura, numa interface pequena e rápida. Empacotado a partir da imagem Docker oficial do MicroBin (licença BSD-3-Clause). Por predefinição, não é necessário iniciar sessão: qualquer pessoa que consiga aceder à aplicação pode enviar e ver pastes, por isso mantenha-a apenas na sua rede de confiança ou defina uma palavra-passe de administrador conforme descrito na página de ajuda da aplicação."
+
+[cs-cz]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[da-dk]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[nl-nl]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[nb-no]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[sv-se]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[el-gr]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[ro-ro]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[th-th]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[vi-vn]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[id-id]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[ar-sa]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."
+
+[he-il]
+name = "MicroBin"
+auth = "__PUBLISHER__"
+descript = "MicroBin is a self-hosted pastebin and file-sharing web app for your TerraMaster NAS. Share text snippets, files and short links with expiry and burn-after-reading options, through a tiny, fast interface. Packaged from the official MicroBin Docker image (BSD-3-Clause). By default no login is required: anyone who can reach the app can upload and view pastes, so keep it on your trusted network or set an admin password as documented on the app's help page."

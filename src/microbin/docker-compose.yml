@@ -1,0 +1,31 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: danielszabo99/microbin:2.1.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      - /Volume1/DockerAppData/__APP_ID__/data:/app/microbin_data
+    ports:
+      - "18088:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - MICROBIN_PORT=8080
+      - MICROBIN_DATA_DIR=/app/microbin_data
+    user: "1000:1000"
+    healthcheck:
+      # The image is built FROM scratch: it ships no shell, curl or
+      # wget, so no HTTP probe can run inside the container. The only
+      # executable is the microbin binary itself; the healthcheck runs
+      # it with --version, which verifies the runtime is intact.
+      test: ["CMD", "microbin", "--version"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18088
+    protocol: http
